@@ -2,28 +2,28 @@
 class Tabsh < Formula
   desc "Your shells and agents, in a browser tab"
   homepage "https://tabsh.cc"
-  version "1.15.0"
+  version "1.15.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Blaise1030/tabsh/releases/download/v1.15.0/tabsh-v1.15.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c30f626faa0060951807fbef2615a22e48018786c16fae88c2baad3f76335927"
+      url "https://github.com/Blaise1030/tabsh/releases/download/v1.15.2/tabsh-v1.15.2-aarch64-apple-darwin.tar.gz"
+      sha256 "44edfe1d1934bb158fccf0c697fa970badf21a839a9ce2c464cfe46bfb7b4b78"
     end
     on_intel do
-      url "https://github.com/Blaise1030/tabsh/releases/download/v1.15.0/tabsh-v1.15.0-x86_64-apple-darwin.tar.gz"
-      sha256 "059f71c63a045363f6a6b3b690fbb2ff9b869444ad30bd85b15d0325210b6e89"
+      url "https://github.com/Blaise1030/tabsh/releases/download/v1.15.2/tabsh-v1.15.2-x86_64-apple-darwin.tar.gz"
+      sha256 "a4bd6e4826d4c746ef2277f86071529ae7380ef9fd035ac26e86b510a757d3dc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Blaise1030/tabsh/releases/download/v1.15.0/tabsh-v1.15.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "188678eb3e2ba737adc7c8e9e9c7775a3a0d1672de7e54c5dcdf0fae09f0399e"
+      url "https://github.com/Blaise1030/tabsh/releases/download/v1.15.2/tabsh-v1.15.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "074f6a4f057ec51a673801986eb44b0df2ec493524e9a6ef16b3926674c55622"
     end
     on_intel do
-      url "https://github.com/Blaise1030/tabsh/releases/download/v1.15.0/tabsh-v1.15.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a13045aba594f8bba8c6544ff462f2423a7f758c3cd1fa274ffbc77960851ba3"
+      url "https://github.com/Blaise1030/tabsh/releases/download/v1.15.2/tabsh-v1.15.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f98e9778425b4738c5e7d7a7ccd528722cfc8812c5158cbd9073ccc39b675b93"
     end
   end
 
